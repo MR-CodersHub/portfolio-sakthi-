@@ -1861,8 +1861,9 @@ a {
     .hero-container {
         width: 100vw;
         height: 100vh;
-        min-height: 480px;
-        max-height: 680px;
+        height: 100dvh;
+        min-height: 100svh;
+        max-height: none;
         position: relative;
         overflow: hidden;
         display: flex;
@@ -2011,7 +2012,7 @@ a {
 
     /* 02. EDITORIAL INTRODUCTION MOBILE COMPACTNESS */
     .intro-section {
-        padding: 2rem 1.25rem;
+        padding: 3.5rem 1.25rem 2.75rem 1.25rem;
     }
 
     .intro-editorial-header {
