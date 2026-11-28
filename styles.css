@@ -1861,8 +1861,8 @@ a {
     .hero-container {
         width: 100vw;
         height: 100vh;
-        height: 100dvh;
-        min-height: 100svh;
+        min-height: 100vh;
+        min-height: 100lvh;
         max-height: none;
         position: relative;
         overflow: hidden;
